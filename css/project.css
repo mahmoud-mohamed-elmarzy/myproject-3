@@ -1,0 +1,314 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Poppins, sans-serif;
+}
+html{
+  scroll-behavior:smooth;
+}
+body{
+  position: relative;
+}
+.conatiner {
+  width: 80%;
+  margin-inline: auto;
+}
+.clear-fix {
+  clear: both;
+}
+
+.title-page {
+  font-size: 48px;
+  font-weight: 700;
+  color: #e74133;
+  position: relative;
+  margin-block: 30px;
+  padding-block: 20px;
+}
+.title-page::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 5%;
+  height: 10px;
+  background-color: #f44336;
+  border-radius: 10px;
+}
+/* start navbar */
+header {
+  background-color: #f44336;
+  width: 20%;
+  padding: 20px;
+  position: fixed;
+  top: 0;
+  bottom: 0;
+}
+
+header h1 {
+  color: white;
+  font-weight: 500;
+  padding: 60px 0;
+}
+.mobile{
+  display: none;
+}
+header h1 p {
+  font-size: 30px;
+}
+
+nav ul {
+  list-style: none;
+  line-height: 40px;
+}
+nav ul li {
+  margin-block: 10px;
+}
+nav ul li a {
+  padding-inline: 10px;
+  display: block;
+  text-decoration: none;
+  font-size: 20px;
+  font-weight: bolder;
+  color: white;
+  transition: 0.2s background-color ease-in, 0.2s color ease-in;
+}
+nav a:hover {
+  background-color: white;
+  color: black;
+}
+/* end navbar */
+
+main{
+  position: absolute;
+  left: 15%;
+}
+
+/* start Interior  */
+.Interior h1 {
+  color: black;
+  font-size: 64px;
+  font-weight: 700;
+  margin-top: 100px;
+  position: relative;
+  margin-block: 20px;
+  padding-bottom: 20px;
+}
+.Interior h1::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 5%;
+  height: 10px;
+  background-color: #f44336;
+  border-radius: 10px;
+}
+.Interior h1 p {
+  font-size: 48px;
+  color: #f44336;
+  font-weight: 500;
+  margin-top: 30px;
+}
+.images .item-img {
+  width: 49%;
+  float: left;
+}
+.images img {
+  opacity: 0.7;
+  width: 100%;
+  padding: 10px;
+}
+img:hover {
+  opacity: 1;
+  cursor: pointer;
+}
+
+/* end Interior */
+/* start Services */
+.Services {
+  padding-block: 50px;
+}
+.Services p {
+  font-size: 18px;
+}
+.Services span {
+  padding-block: 20px;
+  display: block;
+  font-size: 18px;
+}
+/* end Services */
+
+/* start Designers */
+.Designers {
+  padding-block: 50px;
+}
+.Designers .text-span {
+  display: block;
+  padding-block: 20px;
+  font-size: 18px;
+}
+.Designers p {
+  font-size: 18px;
+  padding-bottom: 20px;
+  line-height: 1.3;
+}
+.Designers .Our {
+  font-weight: 700;
+  margin-bottom: 20px;
+  display: block;
+  font-size: 20px;
+}
+.designers {
+  background-color: #f1f1f1;
+  width: 33%;
+  border-radius: 20px;
+  display: inline-block;
+}
+.designers img {
+  width: 100%;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+}
+.designers span {
+  opacity: 0.6;
+}
+.text-Doe {
+  line-height: 2.5;
+  padding-inline: 10px;
+}
+
+/* start Packages */
+.Packages {
+  padding-block: 30px;
+}
+.Packages p {
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 1.8;
+}
+
+.Basic,
+.Pro {
+  width: 49%;
+  border-radius: 20px;
+  display: inline-block;
+  margin-block: 40px;
+  line-height: 1.3;
+}
+.Basic h3,
+.Pro h3 {
+  color: white;
+  font-weight: 500;
+  font-size: 30px;
+  padding: 20px 0;
+  text-align: center;
+  color: white;
+}
+.Basic h3 {
+  background-color: #616161;
+}
+.Pro h3 {
+  background-color: #f44336;
+}
+.Basic ul,
+.Pro ul {
+  text-align: center;
+}
+.Basic li:not(:last-child),
+.Pro li:not(:last-child) {
+  list-style: none;
+  background-color: #F1F1F1;
+  border-bottom: 1px solid rgb(218, 218, 218);
+  padding: 20px 0;
+  font-size: 20px;
+}
+.all-biceca ul li.border-none {
+  padding: 20px 0;
+  font-size: 20px;
+  list-style: none;
+  padding-block: 30px;
+  background-color: #F1F1F1;
+}
+.Basic li b,
+.Pro li b {
+  display: block;
+  padding-bottom: 20px;
+  font-size: 30px;
+  font-weight: 400;
+}
+.Basic li button {
+  padding: 5px 40px;
+  border: none;
+  border-radius: 20px;
+  font-size: 20px;
+  transition: 0.2s all linear;
+  background-color: white;
+}
+.Pro li button {
+  padding: 5px 40px;
+  border: none;
+  border-radius: 20px;
+  font-size: 20px;
+  transition: 0.2s all linear;
+  background-color: #f44336;
+  color: white;
+}
+.Basic li button:hover,
+.Pro li button:hover {
+  background-color: black;
+  color: white;
+  cursor: pointer;
+}
+
+/* end Packages */
+
+/* start Contact */
+
+label {
+  display: block;
+  font-size: 16px;
+  margin-top: 20px;
+}
+input {
+  display: block;
+  width: 95%;
+  border: none;
+  border: 1px solid rgb(201, 201, 201);
+  padding: 15px;
+  outline: none;
+}
+.btn {
+  margin-top: 20px;
+  background-color: #f44336;
+  color: white;
+  font-size: 20px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: 0.2s all linear;
+  margin-bottom: 50px;
+}
+.btn:hover {
+  background-color: rgb(177, 177, 177);
+  color: black;
+}
+/* end Contact */
+
+
+/* start footer */
+
+.footer {
+background-color: #F1F1F1;
+text-align: center;
+padding-block:30px ;
+font-size: 25px;
+}
+
+.footer span {
+padding-block: 40px;
+text-decoration: underline;
+}
+
+/* end footer */
+
